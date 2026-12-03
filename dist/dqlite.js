@@ -748,14 +748,14 @@ function database(method, data) {
 
 
 async function send(data) {
-  if (!data || !data.method) {
-    throw new Error("Invalid request: missing method property.");
+  if (!data || !data.execute) {
+    throw new Error("Invalid request: missing execute property.");
   }
-  const [type, method] = data.method.split(".");
+  const [type, method] = data.execute.split(".");
   if (type === "database") return await (0,_database_js__WEBPACK_IMPORTED_MODULE_0__/* ["default"] */ .A)(method, data);
   if (type === "array") return await (0,_array_js__WEBPACK_IMPORTED_MODULE_1__/* ["default"] */ .A)(method, data);
   if (type === "object") return await (0,_object_js__WEBPACK_IMPORTED_MODULE_2__/* ["default"] */ .A)(method, data);
-  throw new Error(`Unsupported query target type: "${type}" in method "${data.method}"`);
+  throw new Error(`Unsupported query target type: "${type}" in execute "${data.execute}"`);
 }
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ({ send });
 
