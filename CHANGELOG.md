@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/dqlite/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([04e74ee](https://github.com/CoCreateJS/dqlite/commit/04e74ee8698437fe0a01ea2668dc8ff20bb82d4c))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([e199573](https://github.com/CoCreateJS/dqlite/commit/e199573867b22dcb7eb9461c27ce6883478944f1))
+* update server dependencies and database behavior ([91c22cf](https://github.com/CoCreateJS/dqlite/commit/91c22cf5b43987199f577c67951c2a7409ec28bc))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/dqlite/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
