@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/dqlite/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([b872029](https://github.com/CoCreateJS/dqlite/commit/b8720296c9a06c3a3e4679c0d571aca420b496fa))
+
 ## [3.0.1](https://github.com/CoCreateJS/dqlite/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
