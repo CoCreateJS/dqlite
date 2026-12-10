@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/dqlite",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "Lightweight dqlite CRUD wrapper and multi-tenant state routing client for the CoCreate ecosystem.",
   "keywords": [
     "dqlite",
