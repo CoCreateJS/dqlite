@@ -46,10 +46,10 @@
     "./dist": "./dist/dqlite.js"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^3.0.1"
+    "@cocreate/webpack": "^3.0.2"
   },
   "dependencies": {
-    "@cocreate/sqlite": "^3.0.1",
-    "@cocreate/utils": "^3.1.0"
+    "@cocreate/sqlite": "^3.0.2",
+    "@cocreate/utils": "^3.1.1"
   }
 }
